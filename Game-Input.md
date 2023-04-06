@@ -26,4 +26,4 @@ Give input to game adefagia-dev
 ## Function
 |    Name     |   description   |
 | ----------- | --------------- |
-|  InteractPerformed |  increase how much perform is performed |
+|  InteractPerformed | how much interact is performed, from the game |
