@@ -1,7 +1,7 @@
 # Table of Contents
 * [Description](https://github.com/gac-research-club/adefagia-dev/wiki/Highlight-Movement#Description)
-* [Properties](https://github.com/gac-research-club/adefagia-dev/wiki#Properties)
-* [Public Method](https://github.com/gac-research-club/adefagia-dev/wiki#PublicMethod)
+* [Properties](https://github.com/gac-research-club/adefagia-dev/wiki/Highlight-Movement#Properties)
+* [Public Method](https://github.com/gac-research-club/adefagia-dev/wiki/Highlight-Movement#Public-Method)
 ## Description
 This class contains methods for handling all types of highlight movements when the robot is on moving or attacking.
 ## Properties
