@@ -6,6 +6,7 @@ Setiap Player mencontrol [Team](#Team) yang berisi [Robot](#Robot).
 
 # Robot
 
+# Character
 
 # Team
 
