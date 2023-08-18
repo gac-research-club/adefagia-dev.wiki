@@ -8,3 +8,7 @@ Setiap Player mencontrol [Team](#Team) yang berisi [Robot](#Robot).
 
 
 # Team
+
+# Mode
+
+## 3 vs 3 Robot
