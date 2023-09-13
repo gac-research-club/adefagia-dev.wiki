@@ -1,13 +1,5 @@
 # Table Stats
 
-## Basic
-
-It's all about distance
-
-![Frame 1a](https://github.com/gac-research-club/adefagia-dev/assets/43704863/a25e8e7b-4b77-4f90-b5de-020210417587)
-
-![Frame 1b](https://github.com/gac-research-club/adefagia-dev/assets/43704863/dfc355e4-affa-49a8-8f0e-10a920370775)
-
 ## Range Type
 
 ### Short
