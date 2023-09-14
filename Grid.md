@@ -8,7 +8,9 @@
 
 ### Distance
 
-It's all about distance
+It's all about distance. The distance calculate using Breadth First Search.
+
+Look at this article [Breadth First Search](https://www.redblobgames.com/pathfinding/tower-defense/)
 
 ![Frame 1a](https://github.com/gac-research-club/adefagia-dev/assets/43704863/a25e8e7b-4b77-4f90-b5de-020210417587)
 
