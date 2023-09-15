@@ -66,9 +66,9 @@ The energy used is reverse from max to min.
 ## Attack Classification
 | Range Type  | Weapon Name    | Min | Max | Damage Constant | Border Type | Stamina Used | Animation | Damage Output          |
 | ---------- | --------------- | --- | --- | --------------- | ---------- | ------------ | ---------- | ----------------------- |
-| Short      | Shotgun         | 1   | 2   | 7               | Square     | Reverse      | Gunshot    | Damage - Distance       |
-| Projectile | Rocket Launcher | 3   | 8   | 3               | Diamond    | Normal       | Bomb       | Damage + (Distance : 2) |
-| Long       | Sniper          | 1   | 7   | 2               | Cross      | Normal       | Arrow Shot | Damage + Distance       |
+| Short      | Shotgun         | 1   | 2   | 7               | Square     | Reverse      | Gunshot    | Damage - Distance       | Farhan
+| Projectile | Rocket Launcher | 3   | 8   | 3               | Diamond    | Normal       | Bomb       | Damage + (Distance : 2) | Surya
+| Long       | Sniper          | 1   | 7   | 2               | Cross      | Normal       | Arrow Shot | Damage + Distance       | Alip
 
 ## Skill
 | Range Type | Weapon Name     | Stamina Used | Spec                         | Grid Impact | Type Impact | Enumaration | Animation       |
@@ -94,6 +94,6 @@ The energy used is reverse from max to min.
 ## Item Spesification
 | Type        | Effect              | Round |
 | ----------- | ------------------- | ----- |
-| Buff Attack | +2 Damage Constant  | 1     |
-| Buff Armor  | +1 Defense Constant | 1     |
-| Repair      | +10 Health Point    | 1     |
+| Buff Attack | +2 Damage Constant  | 1     | Dzawil
+| Buff Armor  | +1 Defense Constant | 1     | Dzawil
+| Repair      | +10 Health Point    | 1     | Dzawil
