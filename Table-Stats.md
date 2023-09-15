@@ -57,18 +57,18 @@ Example min(1) and max(5)
 The energy used is reverse from max to min.
 
 ## Move Classification
-| Range Type | Weapon Name     | Min | Max | Border Type | Stamina Used |
-| ---------- | --------------- | --- | --- | -------------- |------------ |
-| Short      | Shotgun         | 1   | 4   | Square         |Normal       |
-| Projectile | Rocket Launcher | 1   | 2   | Diamond        |Normal       |
-| Long       | Sniper          | 1   | 3   | Cross          |Normal       |
+| Range Type | Weapon Name     | Min | Max | Border Type | Through | Stamina Used |
+| ---------- | --------------- | --- | --- | -------------- |--|---------- |
+| Short      | Shotgun         | 1   | 4   | Square         |No|Normal       |
+| Projectile | Rocket Launcher | 1   | 2   | Diamond        |No|Normal       |
+| Long       | Sniper          | 1   | 3   | Cross          |No|Normal       |
 
 ## Attack Classification
-| Range Type  | Weapon Name    | Min | Max | Damage Constant | Border Type | Stamina Used | Animation | Damage Output          |
-| ---------- | --------------- | --- | --- | --------------- | ---------- | ------------ | ---------- | ----------------------- |
-| Short      | Shotgun         | 1   | 2   | 7               | Square     | Reverse      | Gunshot    | Damage - Distance       | Farhan
-| Projectile | Rocket Launcher | 3   | 8   | 3               | Diamond    | Normal       | Bomb       | Damage + (Distance : 2) | Surya
-| Long       | Sniper          | 1   | 7   | 2               | Cross      | Normal       | Arrow Shot | Damage + Distance       | Alip
+| Range Type  | Weapon Name    | Min | Max | Damage Constant | Border Type |Through| Stamina Used | Animation | Damage Output          |
+| ---------- | --------------- | --- | --- | --------------- | ---------- | ----|-------- | ---------- | ----------------------- |
+| Short      | Shotgun         | 1   | 2   | 7               | Square     | No|Reverse      | Gunshot    | Damage - Distance       | Farhan
+| Projectile | Rocket Launcher | 3   | 8   | 3               | Diamond    | Yes|Normal       | Bomb       | Damage + (Distance : 2) | Surya
+| Long       | Sniper          | 1   | 7   | 2               | Cross      | No|Normal       | Arrow Shot | Damage + Distance       | Alip
 
 ## Skill
 | Range Type | Weapon Name     | Stamina Used | Spec                         | Grid Impact | Type Impact | Enumaration | Animation       |
