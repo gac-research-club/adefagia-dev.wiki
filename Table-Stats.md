@@ -99,8 +99,8 @@ The energy used is reverse from max to min.
 | Repair      | +10 Health Point    | 1     | Dzawil
 
 ## Supporting Classification
-| Name        | Effect            | Time                                            | Target | Category | min | max | BorderType |
-| ----------- | ----------------- | ----------------------------------------------- | ------ | -------- | --- | --- | ---------- |
-| StunGranate | Stun              | Player 1 (current round), Player 2 (next round) | Grid   | Attack   | 1   | 8   | Diamond    |
-| Smoke       | Invincible        | Player 1 (current round), Player 2 (next round) | Grid   | Defend   | 1   | 8   | Diamond    |
-| Shield      | Spawning Obstacle | Player 1 (current round), Player 2 (next round) | Grid   | Defend  | 1   | 8   | Diamond    |
+| Name        | Effect            | Time                                            | Target | Category | min | max |Through | BorderType |
+| ----------- | ----------------- | ----------------------------------------------- | ------ | -------- | --- | --- |--| ---------- |
+| StunGranate | Stun              | Player 1 (current round), Player 2 (next round) | Grid   | Attack   | 1   | 8   |Yes| Diamond    |
+| Smoke       | Invincible        | Player 1 (current round), Player 2 (next round) | Grid   | Defend   | 1   | 8   |Yes| Diamond    |
+| Shield      | Spawning Obstacle | Player 1 (current round), Player 2 (next round) | Grid   | Defend  | 1   | 8   |Yes| Diamond    |
