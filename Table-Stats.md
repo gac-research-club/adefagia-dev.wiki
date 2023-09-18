@@ -97,3 +97,10 @@ The energy used is reverse from max to min.
 | Buff Attack | +2 Damage Constant  | 1     | Dzawil
 | Buff Armor  | +1 Defense Constant | 1     | Dzawil
 | Repair      | +10 Health Point    | 1     | Dzawil
+
+## Supporting Classification
+| Name        | Effect            | Time                                            | Target | Category | min | max | BorderType |
+| ----------- | ----------------- | ----------------------------------------------- | ------ | -------- | --- | --- | ---------- |
+| StunGranate | Stun              | Player 1 (current round), Player 2 (next round) | Grid   | Attack   | 1   | 8   | Diamond    |
+| Smoke       | Invincible        | Player 1 (current round), Player 2 (next round) | Grid   | Defend   | 1   | 8   | Diamond    |
+| Shield      | Spawning Obstacle |                                                 | Grid   | Attack   | 1   | 8   | Diamond    |
