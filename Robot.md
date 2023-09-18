@@ -1,5 +1,6 @@
-# Table of Contents
+# Robot
 
+![Frame 1 (8)](https://github.com/gac-research-club/adefagia-dev/assets/43704863/5da405a9-58ca-427d-a05a-640a80fbedeb)
 
 * [Description](https://github.com/gac-research-club/adefagia-dev/wiki/Robot-Controller#description)
 * [Properties](https://github.com/gac-research-club/adefagia-dev/wiki/Robot-Controller#properties)
