@@ -103,4 +103,4 @@ The energy used is reverse from max to min.
 | ----------- | ----------------- | ----------------------------------------------- | ------ | -------- | --- | --- | ---------- |
 | StunGranate | Stun              | Player 1 (current round), Player 2 (next round) | Grid   | Attack   | 1   | 8   | Diamond    |
 | Smoke       | Invincible        | Player 1 (current round), Player 2 (next round) | Grid   | Defend   | 1   | 8   | Diamond    |
-| Shield      | Spawning Obstacle |                                                 | Grid   | Attack   | 1   | 8   | Diamond    |
+| Shield      | Spawning Obstacle | Player 1 (current round), Player 2 (next round) | Grid   | Attack   | 1   | 8   | Diamond    |
