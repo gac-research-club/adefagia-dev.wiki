@@ -73,9 +73,9 @@ The energy used is reverse from max to min.
 ## Skill
 | Range Type | Weapon Name     | Stamina Used | Spec                         | Grid Impact | Type Impact | Enumaration | Animation       |
 | ---------- | --------------- | ------------ | ---------------------------- | ------------- | ----------- | ----------- | --------------- |
-| Short      | Shotgun         | 10           | Movement Max x 2             | 0             | Nothing     | Movement    | Dash |
-| Projectile | Rocket Launcher | 10           | Impact = Damage              | 3 x 3         | Square      | Attack      | Omni Fire Blue|
-| Long       | Sniper          | 10           | Through Obstacle & (Max + 3) | 0             | Nothing     | Attack      | Fire Ball       |
+| Short      | Shotgun         | Constant (10)           | Movement Max x 2             | 0             | Nothing     | Movement    | Dash |
+| Projectile | Rocket Launcher | Constant (10)           | Impact = Damage              | 3 x 3         | Square      | Attack      | Omni Fire Blue|
+| Long       | Sniper          | Constant (10)           | Through Obstacle & (Max + 3) | 0             | Nothing     | Attack      | Fire Ball       |
 
 ## Armor Spesification
 | Type      | Defense Constant | Health Point |
