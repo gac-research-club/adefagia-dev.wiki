@@ -77,21 +77,21 @@ The energy used is reverse from max to min.
 | Projectile | Rocket Launcher | Constant (10)           | Impact = Damage              | 3 x 3         | Square      | Attack      | Omni Fire Blue|
 | Long       | Sniper          | Constant (10)           | Through Obstacle & (Max + 3) | 0             | Nothing     | Attack      | Fire Ball       |
 
-## Armor Spesification
+## Armor Specification
 | Type      | Defense Constant | Health Point |
 | --------- | ---------------- | ------------ |
 | Aggresive | 2                | 30           |
 | Balance   | 1                | 40           |
 | Defensive | 0.7              | 50           |
 
-## Helmet Spesification
+## Helmet Specification
 | Type      | (+) Stat Percentage Defends (%) | Stat Percentage Health Point (%) |
 | --------- | ------------------------------- | -------------------------------- |
 | Aggresive | 2                               | \-0.4                            |
 | Balance   | 1                               | 0                                |
 | Defensive | 0                               | 0.3                              |
 
-## Item Spesification
+## Item Specification
 | Type        | Effect              | Round |
 | ----------- | ------------------- | ----- |
 | Buff Attack | +2 Damage Constant  | 1     | Dzawil
